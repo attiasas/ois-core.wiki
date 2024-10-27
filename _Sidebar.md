@@ -7,7 +7,6 @@
 </details>
 
 ---
-
 <details>
 <summary> <h2><a href="https://github.com/attiasas/ois-core/wiki#getting-started">Getting Started</a></h2> </summary>
 
@@ -19,7 +18,6 @@
 </details>
 
 ---
-
 <details>
 <summary> <h2><a href="https://github.com/attiasas/ois-core/wiki#developers-guide">Developer's Guide</a></h2> </summary>
 
