@@ -48,3 +48,6 @@ public boolean update(float dt) {
     return true;  // Continue running this state
 }
 ```
+
+---
+#### Go Back to [Developer's Guide](https://github.com/attiasas/ois-core/wiki#developers-guide)
