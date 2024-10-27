@@ -40,6 +40,7 @@ pluginManagement {
 </details>
 
 ---
+### You are done configuring your OIS project!
 After making these changes, your project structure should look like this:
 ```css
 my-simulation-project/
@@ -61,3 +62,4 @@ my-simulation-project/
                     └── MyStateTest.java
 
 ```
+#### Continue to [Running and Debugging the Simulation](https://github.com/attiasas/ois-core/wiki/Running-and-Debugging-the-Simulation)
