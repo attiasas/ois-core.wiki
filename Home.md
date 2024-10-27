@@ -5,7 +5,7 @@ The OIS ecosystem includes the following components:
 * [Gradle Plugin](https://github.com/attiasas/ois-gradle-plugin) - This plugin acts as a bridge from the OIS ecosystem to the developer simulation project.
 
 ## Getting Started
-* [Setting Up a Dev Environment](https://github.com/attiasas/ois-core/wiki)
+* [Setting Up a Dev Environment](https://github.com/attiasas/ois-core/wiki/Setting-Up-a-Dev-Environment)
 * [Running and Debugging the Simulation](https://github.com/attiasas/ois-core/wiki)
 * [Exporting the Simulation](https://github.com/attiasas/ois-core/wiki)
 
