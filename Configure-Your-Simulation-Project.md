@@ -1,4 +1,4 @@
-This page provides step-by-step instructions for setting up a minimal Java library project using Gradle, specifically tailored for the `open-interactive-simulation-core` library.
+This page provides step-by-step instructions for setting up a minimal OIS project.
 
 ## 1. Create a Minimal Java Library Project with Gradle
 <details>
