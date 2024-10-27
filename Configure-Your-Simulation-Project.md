@@ -41,8 +41,75 @@ pluginManagement {
 
 ## 3. Create your first `IState` class
 <details>
+<br>
 
+In a simulation, there are various phases or "states" (e.g., menus, gameplay, pause screens) that can occur. The `IState` interface allows you to define how these states behave when they are entered, updated, or exited, among other lifecycle methods.
 
+The core methods in the IState interface include:
+
+* `enter`: Invoked when entering the state.
+* `exit`: Invoked when exiting the state.
+* `pause`: Pauses the state.
+* `resume`: Resumes the state after a pause.
+* `resize`: Handles resizing the state (e.g., when the window changes size).
+* `render`: Handles drawing the state.
+* `update`: Updates the state logic.
+* `dispose`: Releases resources when the state is no longer needed.
+
+create a class that implements the `IState` interface. Each method in the interface must be implemented, even if some methods are left empty
+
+```java
+package org.mypackage;
+
+import org.ois.core.state.IState;
+
+public class MyState implements IState {
+    
+    @Override
+    public void enter(Object... parameters) {
+        // Logic when entering the state.
+        // Optional: Handle any parameters passed to this state.
+    }
+
+    @Override
+    public void exit() {
+        // Logic when exiting the state.
+    }
+
+    @Override
+    public void pause() {
+        // Logic when the application is paused at the state.
+    }
+
+    @Override
+    public void resume() {
+        // Logic when the application is resume at the state.
+    }
+
+    @Override
+    public void resize(int width, int height) {
+        // Logic to handle state resizing.
+    }
+
+    @Override
+    public void render() {
+        // Logic to render the state (e.g., drawing elements on screen).
+    }
+
+    @Override
+    public boolean update(float dt) {
+        // Update the state logic (e.g., physics, game events).
+        // Return true to keep the state active, or false to exit the state.
+        return true;
+    }
+
+    @Override
+    public void dispose() {
+        // Clean up resources when the state is no longer needed.
+    }
+}
+
+```
 
 </details>
 
@@ -54,6 +121,21 @@ Create a directory named `simulation` in your project directory, this...
 
 #### Simulation configuration file
 A file named `simulation.ois`
+
+```json
+{
+    "title": "My Simulation Title"
+    "initialState": "MyState",
+    "states": {
+        "MyState": "org.mypackage.MyState"
+    },
+    "runner": {
+        "platforms": [ "Html", "Desktop", "Android" ],
+        "screenWidth": 0,
+        "screenHeight": 0
+    }
+}
+```
 
 #### Assets directory
 This (Optional) directory holds...
