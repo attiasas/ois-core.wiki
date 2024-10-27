@@ -6,9 +6,9 @@ The OIS ecosystem includes the following components:
 
 ## Getting Started
 * [Setting Up a Dev Environment](https://github.com/attiasas/ois-core/wiki/Setting-Up-a-Dev-Environment)
-* [Running and Debugging the Simulation](https://github.com/attiasas/ois-core/wiki)
-* [Exporting the Simulation](https://github.com/attiasas/ois-core/wiki)
+* [Running and Debugging the Simulation](https://github.com/attiasas/ois-core/wiki/Running-and-Debugging-the-Simulation)
+* [Exporting the Simulation](https://github.com/attiasas/ois-core/wiki/Exporting-the-Simulation)
 
 ## Developer's Guide
-* [Managing States](https://github.com/attiasas/ois-core/wiki)
-* [Access Simulation Assets](https://github.com/attiasas/ois-core/wiki)
+* [Managing States](https://github.com/attiasas/ois-core/wiki/Managing-States)
+* [Access Simulation Assets](https://github.com/attiasas/ois-core/wiki/Access-Simulation-Assets)
