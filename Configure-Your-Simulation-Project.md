@@ -117,10 +117,24 @@ public class MyState implements IState {
 ## 4. Add a simulation configuration directory to the project
 <details>
 
-Create a directory named `simulation` in your project directory, this...
+#### Simulation directory
+Create a directory named `simulation` in your project root directory, this directory will hold all of your project configurations and assets.
 
 #### Simulation configuration file
+The `simulation.ois` file is a JSON configuration file used to define the settings for your simulation.
+This file allows you to specify the title, initial state, available states, target platforms, and screen dimensions for the simulation.
 A file named `simulation.ois`
+
+##### Key Elements
+1. `title` (Optional): The title of your simulation, which may be displayed in the window title bar or launcher, depending on the platform.
+2. `states`: A map of all of the project implementations of `IState` mapped to a unique key to identify them.
+3. `initialState`: Specifies the state in which the simulation should start. This must correspond to one of the states defined in the states section.
+4. `runner` (Optional): Defines the simulation runner configurations such as the intended platform for the simulation and its screen dimensions.
+    * `platforms`:  An array of platforms on which the simulation can run. If no platforms are specified, the simulation will run on all available platforms by default.
+    * `screenWidth`: The width of the simulation screen. A value of `0` means the screen will dynamically fill the available space (this is the default behavior).
+    * `screenHeight`: The height of the simulation screen. A value of `0` means the screen will dynamically fill the available space (this is the default behavior).
+
+Here is the structure of a typical `simulation.ois` file:
 
 ```json
 {
@@ -137,11 +151,34 @@ A file named `simulation.ois`
 }
 ```
 
+<details>
+<summary>Minimal Configurations</summary>
+
+The minimal required fields in the `simulation.ois` file are `initialState` and `states`. These fields define the starting point and the available states for your simulation. The other fields are optional, and if not provided, default values will be used.
+```json
+{
+    "initialState": "MyState",
+    "states": {
+        "MyState": "org.mypackage.MyState"
+    }
+}
+```
+
+</details>
+
 #### Assets directory
-This (Optional) directory holds...
+To use assets in your simulation you need to place them inside the `assets` directory.
+The OIS infrastructure will know to include them with the simulation.
 
 #### Reflection configuration file
-For `HTML` supported project, this (Optional) `reflection.ois` file....
+For `HTML` supported project that needs to use Reflection.
+You can specify the package that will be reflected inside (Optional) `reflection.ois` JSON configuration file.
+```json
+[
+   "org.mypackage.ClassToReflect",
+   "org.mypackage.OtherClassToReflect"
+]
+```
 
 </details>
 
