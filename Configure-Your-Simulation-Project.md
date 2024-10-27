@@ -39,6 +39,30 @@ pluginManagement {
 
 </details>
 
+## 3. Create your first `IState` class
+<details>
+
+
+
+</details>
+
+
+## 4. Add a simulation configuration directory to the project
+<details>
+
+Create a directory named `simulation` in your project directory, this...
+
+#### Simulation configuration file
+A file named `simulation.ois`
+
+#### Assets directory
+This (Optional) directory holds...
+
+#### Reflection configuration file
+For `HTML` supported project, this (Optional) `reflection.ois` file....
+
+</details>
+
 ---
 ### You are done configuring your OIS project!
 After making these changes, your project structure should look like this:
@@ -50,16 +74,10 @@ my-simulation-project/
 │   ├── assets
 │   └── simulation.ois
 └── src
-    ├── main
-    │   └── java
-    │       └── org
-    │           └── mypackage
-    │               └── MyState.java
-    └── test
+    └── main
         └── java
             └── org
                 └── mypackage
-                    └── MyStateTest.java
-
+                    └── MyState.java
 ```
 #### Continue to [Running and Debugging the Simulation](https://github.com/attiasas/ois-core/wiki/Running-and-Debugging-the-Simulation)
