@@ -18,7 +18,7 @@ gradle init --type java-library
 ## 2. Configure your project to OIS ecosystem
 <details>
 
-### Update Your `build.gradle` File
+#### Update Your build File
 Open the `build.gradle` file generated in the project root directory and add the following configuration to apply the OIS simulation plugin:
 ```groovy
 plugins {
@@ -26,7 +26,7 @@ plugins {
 }
 ```
 
-### Configure Plugin Management
+#### Configure Plugin Management
 Next, you need to modify the `settings.gradle` file to specify where to find the OIS simulation plugin since it is not publicly available. Open the `settings.gradle` file and add the following configuration:
 ```groovy
 pluginManagement {
