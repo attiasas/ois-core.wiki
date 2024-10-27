@@ -43,3 +43,7 @@ The OIS ecosystem is not available in Maven Central and must be installed locall
     ./gradlew publishToMavenLocal
     ```
    </details>
+
+---
+### The development environment is set up!
+#### Continue to [Configure Your Simulation Project](https://github.com/attiasas/ois-core/wiki/Configure-Your-Simulation-Project)
