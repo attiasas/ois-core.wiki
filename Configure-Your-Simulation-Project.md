@@ -117,12 +117,12 @@ public class MyState implements IState {
 ## 4. Add a simulation configuration directory to the project
 <details>
 
-#### Simulation directory
+#### 🗂️ Simulation directory
 Create a directory named `simulation` in your project root directory, this directory will hold all of your project configurations and assets.
 
 ---
 
-#### Simulation configuration file
+#### ⚙️ Simulation configuration file
 The `simulation.ois` file is a JSON configuration file used to define the settings for your simulation.
 This file allows you to specify the title, initial state, available states, target platforms, and screen dimensions for the simulation.
 A file named `simulation.ois`
@@ -170,13 +170,13 @@ The minimal required fields in the `simulation.ois` file are `initialState` and 
 
 ---
 
-#### Assets directory
+#### 🎨 Assets directory
 To use assets in your simulation you need to place them inside the `assets` directory.
 The OIS infrastructure will know to include them with the simulation.
 
 ---
 
-#### Reflection configuration file
+#### 📑 Reflection configuration file
 For `HTML` supported project that needs to use Reflection.
 You can specify the package that will be reflected inside (Optional) `reflection.ois` JSON configuration file.
 ```json
