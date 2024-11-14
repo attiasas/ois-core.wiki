@@ -31,7 +31,9 @@ build/
 └── ois/
     └── distribution/
         ├── desktop/
+        |   └── <project-title>.zip
         ├── android/
+        |   └── <project-title>.zip
         └── html/
             └── <project-title>.zip
 ```
@@ -41,3 +43,7 @@ build/
 
 The `<project-title>.zip` file will contain the entire HTML-based simulation. This archive is ready to be deployed directly to web hosting services. The content inside includes all necessary JavaScript, HTML, and assets for your simulation to run in a browser.
 the HTML export is designed to be easily uploaded to hosting platforms like `Itch.io`, `GitHub Pages`, or similar.
+
+### Exporting for Desktop
+
+### Exporting for Android
