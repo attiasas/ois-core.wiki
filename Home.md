@@ -11,5 +11,11 @@ The OIS ecosystem includes the following components:
 * [Exporting the Simulation](https://github.com/attiasas/ois-core/wiki/Exporting-the-Simulation)
 
 ## Developer's Guide
+* Glossary of basic objects:
+  * DataNode
+  * ManagedState
+  * Entity
+  * Component
+  * IRenderer
 * [Managing States](https://github.com/attiasas/ois-core/wiki/Managing-States)
 * [Access Simulation Assets](https://github.com/attiasas/ois-core/wiki/Access-Simulation-Assets)
